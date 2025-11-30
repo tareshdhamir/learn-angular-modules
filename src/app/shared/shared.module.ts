@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 import { AlertComponent } from './alert/alert.component';
-
 
 
 @NgModule({
@@ -9,8 +9,13 @@ import { AlertComponent } from './alert/alert.component';
     AlertComponent
   ],
   imports: [
-    CommonModule
+    CommonModule,
+    FormsModule
   ],
-  exports: [AlertComponent]
+  exports: [
+    AlertComponent,
+    CommonModule,
+    FormsModule
+  ]
 })
 export class SharedModule { }
